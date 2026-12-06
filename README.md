@@ -35,7 +35,7 @@ No external dependencies are required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/python-tcp-port-scanner.git
+   git clone https://github.com/z0wei/python-tcp-port-scanner.git
    ```
 
 2. Navigate to the project directory:
