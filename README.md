@@ -80,3 +80,7 @@ This tool is intended for educational purposes and authorized testing only.
 Only scan systems that you own or have explicit permission to test.
 
 The author is not responsible for misuse of this software.
+
+## Development
+
+This project is under active development.
